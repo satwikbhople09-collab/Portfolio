@@ -1,2 +1,2 @@
 # Portfolio
-This is my Portfolio.
+This is my Git Repo for Portfolio.
