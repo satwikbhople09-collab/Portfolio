@@ -5,14 +5,56 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Portfolio</title>
   
-    <style>
-
-    </style>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&family=Instrument+Serif:ital@1&display=swap">
+    <link rel="stylesheet" href="style.css">
   
 </head>
 <body>
-    <h1>Welcome to My Website</h1>
-    <p>This is a paragraph of text.</p>
-    <a href="https://example.com">Visit Example</a>
+    <div id="intro" aria-hidden="true"><div id="intro-name"></div></div>
+  <div id="progress"></div>
+  <div id="cursor" aria-hidden="true"></div>
+  <canvas id="dust" aria-hidden="true"></canvas>
+  <header class="nav"><a href="#home" id="brand"></a><nav id="links"></nav></header>
+  <main>
+    <section id="home" class="hero">
+      <canvas id="face" aria-hidden="true"></canvas>
+      <h1 id="title">PORTFOLIO</h1>
+      <p class="role"><b id="role-main"></b> <i id="role-sub"></i></p>
+      <a class="pill" href="#contact">Contact</a>
+    </section>
+    <section id="about">
+      <div class="two">
+        <h2 class="chrome big">Intro</h2>
+        <div class="glass"><p id="about-text"></p></div>
+      </div>
+      <div class="marquee" aria-label="Skills"><div class="track" id="skills"></div></div>
+    </section>
+    <section id="service">
+      <h2 class="chrome big right">What I<br>can do</h2>
+      <ul id="service-list"></ul>
+    </section>
+    <section id="project">
+      <h2 class="chrome sel">SELECTED <i>work</i></h2>
+      <div id="project-list"></div>
+    </section>
+    <section id="play">
+      <p class="hint">Break it if you can.</p>
+      <canvas id="game" aria-label="Breakout game"></canvas>
+    </section>
+    <section id="contact">
+      <canvas id="flow" aria-hidden="true"></canvas>
+      <div class="smoke" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="two">
+        <div>
+          <h2 class="chrome big">Get in touch</h2>
+          <p class="lead" id="contact-text"></p>
+          <a class="pill" id="mail-btn" href="#">Send an email</a>
+        </div>
+        <div class="glass" id="contact-card"></div>
+      </div>
+      <footer>&copy; <span id="year"></span> <span id="foot-name"></span></footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
 </body>
 </html>
